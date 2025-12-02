@@ -1,0 +1,15 @@
+import express from 'express';
+import mongoose from 'mongoose';
+import userRoutes from './routes/userRoutes';
+import activityRoutes from './routes/activityRoutes';
+import teamRoutes from './routes/teamRoutes';
+import leaderboardRoutes from './routes/leaderboardRoutes';
+import suggestionRoutes from './routes/suggestionRoutes';
+const app = express();
+app.use(express.json());
+app.use('/api/users', userRoutes);
+app.use('/api/activities', activityRoutes);
+app.use('/api/teams', teamRoutes);
+app.use('/api/leaderboards', leaderboardRoutes);
+app.use('/api/suggestions', suggestionRoutes);
+export default app;
